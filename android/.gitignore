@@ -1,0 +1,62 @@
+# ============================
+# FLUTTER & DART
+# ============================
+build/
+.dart_tool/
+.packages
+.pub-cache/
+pubspec.lock
+
+# ============================
+# ANDROID BUILD
+# ============================
+android/.gradle/
+android/app/release/
+android/app/profile/
+android/app/debug/
+android/app/.cxx/        # <- penyebab repo kamu membengkak 409MB
+android/key.properties
+
+# Keystore files
+*.keystore
+*.jks
+
+# Gradle cache
+.gradle/
+**/gradlew
+**/gradlew.bat
+**/gradle-wrapper.jar
+**/gradle-wrapper.properties
+
+# Local properties
+local.properties
+
+# NDK / CMake
+**/cmake-build-debug/
+**/cmake-build-release/
+**/.cxx/
+
+# ============================
+# iOS
+# ============================
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/.symlinks/
+ios/Flutter/Flutter.framework/
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.podspec
+
+# ============================
+# VISUAL STUDIO CODE
+# ============================
+.vscode/
+
+# ============================
+# MISC
+# ============================
+*.lock
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
